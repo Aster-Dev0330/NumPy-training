@@ -29,7 +29,8 @@ def main():
     x_z = np.ones(2,3)
     x_z = np.random.rand(2,3)
     print(x_z)
-
+    
+------------------------------
     x = np.array(
         [[1, 2, 3],
          [4, 5, 6]]
@@ -38,6 +39,7 @@ def main():
     print(x)
     print(result)
 
+------------------------------
     x = np.array(
         [[1, 2, 3],
          [4, 5, 6]]
@@ -51,6 +53,7 @@ def main():
     print(x)
     print(result)
 
+------------------------------
     x = np.array(
         [[1, 2, 3],
          [4, 5, 6]]
@@ -64,8 +67,36 @@ def main():
     result = np.dot(x, y)
     print(result)
 
-    '''
+------------------------------
+    x = np.array(
+        [[1, 2, 3],
+         [4, 5, 6]]
+    )
+    y = np.array(
+        [[10, 20, 30],
+         [40, 50, 60]]
+    )
 
+    resuly = x.reshape(3,2)
+    resuly = x.flatten()
+    resuly = x[:,1]
+    resuly = np.concatenate([x,y],0)
+
+    print(resuly)
+
+------------------------------
+    '''
+    x = np.array(
+        [[1, 2, 3],
+         [4, 5, 6]]
+    )
+    y = np.array(
+        [[10, 20, 30],
+         [40, 50, 60]]
+    )
+
+    resuly = np.concatenate([x,y],0)
+    print(resuly)
 
 
 
